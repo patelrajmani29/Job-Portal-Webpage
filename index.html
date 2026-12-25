@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <!-- search <i class="fa-solid fa-magnifying-glass"></i>
+     <i class="fa-regular fa-magnifying-glass"></i> -->
+
+     <!-- location <i class="fa-solid fa-location-dot"></i>
+      <i class="fa-regular fa-location-dot"></i> -->
+
+      <!-- upload 
+       <i class="fa-regular fa-arrow-up-from-bracket"></i>-->
+
+      
+</head>
+<body>
+    
+<div class="Main-Container">
+            <div class="nav-bar">
+                <div class="first">
+                    <div class="color">
+                        <div class="red"></div>
+                        <div class="orange"></div>
+                        <div class="green"></div>
+                    </div>
+                    <div class="angular">
+                        <i class="fa-solid fa-angle-left"></i>
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+                
+                <div class="search">
+                    <div class="lock">
+                       <i class="fa-solid fa-lock"></i>
+                       www.jobify-findjobs.com
+                    </div>
+                    <div class="rotate">
+                        <i class="fa-solid fa-arrow-rotate-right"></i>
+        
+                    </div>
+                </div>
+                <div class="icons">
+                    <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+            </div>
+
+                <!-- /*=================================
+                        4. Nav_Bar(Second)
+                ================================= */ -->
+            <div class="Nav-bar-sec">
+                <div class="logo-text">
+                    <div class="logo"></div>
+                    <div class="text">Jobify</div>
+                </div>
+
+                <div class="anchors">
+                    <a href="#">Home</a>
+                    <a href="$">Find Jobs</a>
+                    <a href="#">Hire Talent</a>
+                    <a href="&">Create Job</a>
+                    <a href="*">About</a>
+                </div>
+
+                <div class="profile">
+                   <div class="pro-text">
+                    <h5>Mr. Park</h5>
+                    <p>Job Seeker</p> 
+                   </div>
+                   <div class="pro-logo"></div>
+                </div>
+            </div>
+    <div class="Container">
+       <div class="Container1">
+            <div class="filter-header">
+                <h3>Filter</h3>
+                <button type="reset" id="btn">Reset</button>
+            </div>
+      
+        
+       <form action="/action">
+            <section class="filter-section">
+                <h3>Sorted By</h3>
+
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" name="sort" value="recent">Recently</label>
+                    <label><input type="checkbox" name="sort" value="az">A-Z</label>
+                    <label><input type="checkbox" name="sort" value="salary">Top Salary</label>
+                    <label><input type="checkbox" name="sort" value="rate">Rating</label>
+                </div>
+            </section>
+
+            <section class="filter-section">
+                <h3>Job Type</h3>
+
+                <div class="checkbox-JobType">
+                     <label><input type="checkbox" name="jobtype" value="FT">Full Time</label>
+                     <label><input type="checkbox" name="jobtype" value="PT">Part-Time</label>
+                     <label><input type="checkbox" name="jobtype" value="Cont">Contractual</label>
+                     <label><input type="checkbox" name="fre">Freelance</label>
+                     <label><input type="checkbox" name="jobtype" value="Int">Internship</label>
+                </div>
+            </section>
+        <section class="filter-section">
+            <h3>Work Location</h3>
+            <div class="checkbox-Work_Location">
+                        <label><input type="checkbox" name="Work-Location" value="OS">On-Site</label>
+                        <label><input type="checkbox" name="Work-Location" value="remote">Remote </label>
+                        <label><input type="checkbox" name="Work-Location" value="hybrid">Hybrid </label>
+            </div>
+        </section>
+        <section class="filter-section">
+            <h3>Experence Level</h3>
+            <div class="checkbox-Experence_Level">
+                        <label><input type="checkbox" name="Experence_Level" value="freshers">Freshers</label>
+                        <label><input type="checkbox" name="Experence_Level" value="bg">Beginner </label>
+                        <label><input type="checkbox" name="Experence_Level" value="mid">Intermediate</label>
+                        <label><input type="checkbox" name="Experence_Level" value="expert">Expert</label>
+            </div>
+        </section>
+
+        <section class="filter-section">
+            <h3>Salary Range</h3>
+
+            <div class="slider">
+                <div class="track"></div>
+                <div class="selected-range"></div>
+
+                <input type="range" min="0" max="100" value="75">
+                <input type="range" min="0" max="100" value="15">
+            </div>
+
+            <div class="slider-labels">
+                <span>$50k</span>
+                <spna>$120k</spna>
+            </div>
+        </section>
+
+       </form> 
+</div>
+
+<div class="Container2">
+    <div class="Container21">
+        <div class="top">
+           <h3>Find Your Dream job here!</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="bottom">
+                      
+                <div class="company">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="A01" name="input" placeholder="Search Job title or Company here...">
+                </div>
+
+                <div class="country">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <input type="text" id="A02" name="input" placeholder="Search Country or City here...">
+                </div>     
+                
+                <div class="third"><button>Search</button></div>
+        </div>
+
+    </div>
+
+
+    <div class="Container22">
+        <div class="show">Showing <span> 20,982</span> available jobs</div>
+        <div class="near">
+            <p>Short By:</p>
+            <button>Nearest</button>
+        </div>
+    </div>
+
+    <div class="Container23">
+        <!-- Google -->
+        <div class="google">
+            <!-- g1 -->
+            <div class="g1">
+                <div class="g1_logo"></div>
+                <div class="g1_name">
+                    <span>
+                        <h4>Sr. Product Designer</h4>
+                    </span>
+                    <p>Gemini
+                        <span>
+                            <i class="fa-solid fa-diamond"></i>
+                        </span>
+                        12 Applicants
+                    </p>
+                </div>
+                <div class="g1_icon">
+                    <i class="fa-regular fa-bookmark"></i>
+                </div> 
+            </div>
+            <!-- g1 -->
+
+            <!-- g2 -->
+            <div class="g2">
+                <div id="F-L" class="tag">Full-Time</div>
+                <div id="Remote" class="tag">Remote</div>
+                <div id="Expert" class="tag">Expert</div>
+            </div>
+            <!-- g2 -->
+
+            <!-- g3 -->
+            <div class="g3"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima iure at tempora Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima iure at tempora..</p></div>
+            <!-- g3 -->
+
+            <!-- g4 -->
+            <div class="g4">
+                <div class="doller"><span>$132k</span>/m</div>
+                <div class="clock"><i class="fa-regular fa-clock"></i> Posted 12 days ago</div>
+            </div>
+            <!-- g4 -->
+
+        </div>
+<!-- Google End -->
+
+<!-- Apple Start -->
+<div class="apple">
+    <!-- a1 -->
+    <div class="a1">
+        <div class="a1_logo"></div>
+        <div class="a1_name">
+            <span><h4>Interaction Designer</h4></span> 
+            <p>Apple<span><i class="fa-solid fa-diamond"></i></span>26 Applicants</p>
+        </div>
+
+        <div class="a1_icon">
+            <i class="fa-regular fa-bookmark"></i>
+        </div>
+    </div>
+    <!-- a1 -->
+
+
+    <!-- a2 -->
+    <div class="a2">
+        <div id="blue1" class="tag1">Full-Time</div>
+        <div id="purple1" class="tag1">Ramote</div>
+        <div id="orange1" class="tag1">Hybrid</div>
+    </div>
+    <!-- a2 -->
+
+    <!-- a3 -->
+    <div class="a3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam eaque atque dolorum maxime cupiditate officia tempore provident.</div>
+    <!-- a3 -->
+
+    <!-- a4-->
+    <div class="a4">
+        <div class="doller1">
+            <span>$100k</span>/m
+        </div>
+        <div class="clock">
+            <i class="fa-regular fa-clock"></i>
+            Posted 12 days ago
+        </div>
+        
+    </div>
+    <!-- a4 -->
+</div>
+<!-- Apple End -->
+
+<!-- Spotify -->
+<div class="Spotify">
+  <div class="s1">
+    <div class="s1_logo"></div>
+    <div class="s1_name"> 
+       <span><h4>Design Product Manager</h4></span> 
+        <p>Spotify<span><i class="fa-solid fa-diamond"></i></span>56 Applicants</p>
+    </div>
+    <div class="s1_icon">
+        <span><i class="fa-regular fa-bookmark"></i></span>
+    </div>
+  </div>
+  <div class="s2">
+    <div id="blue2" class="tag2">Full-Time</div>
+    <div id="purple2" class="tag2">Internship</div>
+    <div id="orange2" class="tag2">Hybrid</div>
+  </div>
+  <div class="s3">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, nihil. Magnam pariatur amet ipsum culpa accusamus doloremque. Id explicabo...
+    </p>
+  </div>
+  <div class="s4">
+    <div class="doller2"> 
+        <span>$232k</span>/m
+    </div>
+    <div class="clock2"> 
+        <i class="fa-regular fa-clock"></i>
+        Posted 12 days ago</div>
+  </div>
+</div>
+<!-- Spotify-End -->
+
+<!-- Reddit -->
+        <div class="reddit">
+            <div class="r1">
+                <div class="r1_logo"></div>
+                <div class="r1_name"><span><h4>Backend Engineer</h4></span>
+                <p>Reddit<span><i class="fa-solid fa-diamond"></i></span>134 Applicants</p></div>
+                <div class="r1_icon"> <span><i class="fa-regular fa-bookmark"></i></span></div>
+            
+            </div>
+            <div class="r2">
+                <div id="blue3" class="tag3">Full-Time</div>
+                <div id="purple3" class="tag3">Hybrid</div>
+                <div id="orange3" class="tag3">Internship</div>
+            </div>
+
+            <div class="r3">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad voluptate excepturi aliquid impedit dolor nostrum saepe... 
+                </p>
+            </div>
+
+            <div class="r4">
+                <div class="doller3"><span>$145k</span>/m</div>
+                <div class="clock3"> 
+                    <i class="fa-regular fa-clock"></i>
+                    Posted 12 days ago
+                </div>
+            </div>
+        </div>
+        <!-- reddit-End -->
+
+        <!-- Ui -->
+        <div class="ui">
+            <div class="u1">
+                <div class="u1_logo"></div>
+                <div class="u1_name"><span><h4>Cyber Engineer</h4></span>
+                <p>Reddit<span><i class="fa-solid fa-diamond"></i></span>134 Applicants</p></div>
+                <div class="u1_icon"> <span><i class="fa-regular fa-bookmark"></i></span></div>
+            
+            </div>
+            <div class="u2">
+                <div id="blue4" class="tag4">Full-Time</div>
+                <div id="purple4" class="tag4">Hybrid</div>
+                <div id="orange4" class="tag4">Internship</div>
+            </div>
+
+            <div class="u3">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad voluptate excepturi aliquid impedit dolor nostrum saepe... 
+                </p>
+            </div>
+
+            <div class="u4">
+                <div class="doller4"><span>$145k</span>/m</div>
+                <div class="clock4"> 
+                    <i class="fa-regular fa-clock"></i>
+                    Posted 12 days ago
+                </div>
+            </div>
+        </div>
+        <!-- Ui-End -->
+
+
+        <!-- pinterest -->
+        <div class="pinterest">
+            <div class="pin1">
+                <div class="pin1_logo"></div>
+                <div class="pin1_name"><span><h4>Cloud Engineer</h4></span>
+                <p>Reddit<span><i class="fa-solid fa-diamond"></i></span>134 Applicants</p></div>
+                <div class="pin1_icon"> <span><i class="fa-regular fa-bookmark"></i></span></div>
+            
+            </div>
+            <div class="pin2">
+                <div id="blue5" class="tag5">Full-Time</div>
+                <div id="purple5" class="tag5">Hybrid</div>
+                <div id="orange5" class="tag5">Internship</div>
+            </div>
+
+            <div class="pin3">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad voluptate excepturi aliquid impedit dolor nostrum saepe... 
+                </p>
+            </div>
+
+            <div class="pin4">
+                <div class="doller5"><span>$145k</span>/m</div>
+                <div class="clock5"> 
+                    <i class="fa-regular fa-clock"></i>
+                    Posted 12 days ago
+                </div>
+            </div>
+        </div>
+        <!-- pinterest-End -->
+
+        <!-- facebook -->
+        <div class="facebook"><div class="r1">
+                <div class="fac1_logo"></div>
+                <div class="fac1_name"><span><h4>DevOps Engineer</h4></span>
+                <p>Reddit<span><i class="fa-solid fa-diamond"></i></span>134 Applicants</p></div>
+                <div class="fac1_icon"> <span><i class="fa-regular fa-bookmark"></i></span></div>
+            
+            </div>
+            <div class="fac2">
+                <div id="blue6" class="tag6">Full-Time</div>
+                <div id="purple6" class="tag6">Hybrid</div>
+                <div id="orange6" class="tag6">Internship</div>
+            </div>
+
+            <div class="fac3">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad voluptate excepturi aliquid impedit dolor nostrum saepe... 
+                </p>
+            </div>
+
+            <div class="fac4">
+                <div class="doller6"><span>$145k</span>/m</div>
+                <div class="clock6"> 
+                    <i class="fa-regular fa-clock"></i>
+                    Posted 12 days ago
+                </div>
+            </div></div>
+        <!-- facebook-End -->
+
+        <!-- growth -->
+        <div class="growth">
+                <div class="gr1">
+                    <div class="gr1_logo"></div>
+                    <div class="gr1_name"><span><h4>Product Engineer</h4></span>
+                    <p>Reddit<span><i class="fa-solid fa-diamond"></i></span>134 Applicants</p></div>
+                    <div class="gr1_icon"> <span><i class="fa-regular fa-bookmark"></i></span>
+                </div>
+            
+            </div>
+            <div class="gr2">
+                <div id="blue7" class="tag7">Full-Time</div>
+                <div id="purple7" class="tag7">Hybrid</div>
+                <div id="orange7" class="tag7">Internship</div>
+            </div>
+
+            <div class="gr3">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad voluptate excepturi aliquid impedit dolor nostrum saepe... 
+                </p>
+            </div>
+
+            <div class="gr4">
+                <div class="doller7"><span>$145k</span>/m</div>
+                <div class="clock7"> 
+                    <i class="fa-regular fa-clock"></i>
+                    Posted 12 days ago
+                </div>
+            </div></div>
+        <!-- growth-End -->
+
+        <!-- linkdin -->
+        <div class="linkdin">
+            <div class="In1">
+                <div class="In1_logo"></div>
+                <div class="In1_name"><span><h4>Software Engineer</h4></span>
+                <p>Reddit<span><i class="fa-solid fa-diamond"></i></span>134 Applicants</p></div>
+                <div class="In1_icon"> <span><i class="fa-regular fa-bookmark"></i></span></div>
+            
+            </div>
+            <div class="In2">
+                <div id="blue8" class="tag8">Full-Time</div>
+                <div id="purple8" class="tag8">Hybrid</div>
+                <div id="orange8" class="tag8">Internship</div>
+            </div>
+
+            <div class="In3">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad voluptate excepturi aliquid impedit dolor nostrum saepe... 
+                </p>
+            </div>
+
+            <div class="In4">
+                <div class="doller8"><span>$145k</span>/m</div>
+                <div class="clock8"> 
+                    <i class="fa-regular fa-clock"></i>
+                    Posted 12 days ago
+                </div>
+            </div></div>
+        <!-- linkdin-End -->
+
+    </div>
+</div>
+
+<!-- container -->
+</div>
+
+</body>
+</html>
